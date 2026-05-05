@@ -83,11 +83,10 @@ python app.py
 ## 五、目录结构参考
 ```
 mvp_study_assistant/
-├── app.py               # 项目入口 + Gradio前端界面
-├── llm_providers.py     # LLM封装调用模块
-├── agent_task.py        # 多Agent调度逻辑
-├── requirements.txt     # 依赖清单
-└── README.md            # 项目说明文档
+├── app.py               # 项目入口 + Gradio前端 + 核心业务逻辑（多Agent调度+LLM调用）
+├── requirements.txt     # 项目依赖清单
+├── readme.md            # 项目说明文档
+└── __pycache__/         # Python编译缓存文件（无需手动操作）
 ```
 
 ## 六、常见问题
