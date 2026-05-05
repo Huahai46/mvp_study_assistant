@@ -2,7 +2,7 @@ import gradio as gr
 from openai import OpenAI
 
 # ---------- 配置 ----------
-API_KEY = "sk-itthqssatlwtezvfgrnzxuzpjvaszeqspqxvopbhpekajynr"  # 请替换为实际密钥
+API_KEY = "你的api密钥"  # 请替换为实际密钥
 BASE_URL = "https://api.siliconflow.cn/v1"
 MODEL = "Pro/zai-org/GLM-4.7"
 
